@@ -1,0 +1,19 @@
+numpy==1.26
+pandas==2.2.2
+scikit-learn==1.3.2
+matplotlib==3.8.1
+jupyterlab==4.0.6
+# Choose one DL framework (uncomment one)
+# PyTorch (CPU; change according to your CUDA): 
+# torch==2.2.0+cpu
+# torchvision==0.15.2+cpu
+# TensorFlow (CPU):
+tensorflow==2.13.0
+shap==0.41.0
+tflite-runtime==2.14.0
+flower==2.2.0           # simple FL framework
+#opacus==1.4.0           # PyTorch DP (if using PyTorch)
+tensorflow-privacy==0.8.0  # if using TF
+onnxruntime==1.15.0
+pyyaml==6.0
+requests==2.31.0
